@@ -1,0 +1,30 @@
+# React
+product-management-ui/node_modules/
+product-management-ui/dist/
+
+# Electron
+product-management-ui/release/
+product-management-ui/out/
+
+# .NET
+ProductManagementAPI/bin/
+ProductManagementAPI/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment Files
+.env
+.env.local
+
+# OS Files
+.DS_Store
+Thumbs.db
