@@ -1,12 +1,17 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import "./index.css";
+import "react-toastify/dist/ReactToastify.css";
+
+import ToastHost from "./components/ToastHost";
+import { ThemeProvider } from "./contexts/ThemeContext";
 import App from "./App.jsx";
-import { ToastContainer } from "react-toastify";
+import "./index.css";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <App />
-    <ToastContainer position="top-right" autoClose={3000} theme="dark" />
+    <ThemeProvider>
+      <App />
+      <ToastHost />
+    </ThemeProvider>
   </StrictMode>,
 );

@@ -1,10 +1,10 @@
-import productApi from "../api/productApi";
+import apiClient from "../api/client";
 
-export const getProducts = () => productApi.get("/products");
+export const getProducts = () => apiClient.get("/products");
 
-export const createProduct = (data) => productApi.post("/products", data);
+export const createProduct = (data) => apiClient.post("/products", data);
 
 export const updateProduct = (id, data) =>
-  productApi.put(`/products/${id}`, data);
+  apiClient.put(`/products/${id}`, data);
 
-export const deleteProduct = (id) => productApi.delete(`/products/${id}`);
+export const deleteProduct = (id) => apiClient.delete(`/products/${id}`);

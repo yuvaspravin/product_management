@@ -12,11 +12,15 @@
     "electron": "electron ."
   },
   "dependencies": {
+    "@tailwindcss/vite": "~4.3.0",
     "axios": "~1.16.1",
     "electron-is-dev": "~3.0.1",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
+    "react-icons": "~5.6.0",
+    "react-router-dom": "~7.6.3",
     "react-toastify": "~11.1.0",
+    "tailwindcss": "~4.3.0",
     "zod": "~4.4.3"
   },
   "devDependencies": {
